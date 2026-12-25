@@ -11,7 +11,7 @@
     "test": "test"
   },
   "dependencies": {
-    "@discordjs/builders": "1.14.1",
+    "@discordjs/builders": "1.15.0",
     "@discordjs/rest": "2.6.3",
     "@discordjs/voice": "0.19.2",
     "@snazzah/davey": "0.1.11",
